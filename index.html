@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Account Deletion – CodeBlink</title>
-    <!-- Clean, modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
@@ -84,6 +83,8 @@
             padding: 12px 32px;
             margin-bottom: 36px;
             backdrop-filter: blur(10px);
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
         .badge-icon {
@@ -205,7 +206,7 @@
             display: inline-block;
             background: rgba(0, 229, 255, 0.06);
             border: 1px solid rgba(0, 229, 255, 0.2);
-            border-radius: var(--radius-sm);
+            border-radius: 16px;
             padding: 10px 20px;
             margin-top: 8px;
         }
@@ -245,13 +246,14 @@
             color: var(--text-secondary);
         }
 
-        /* Responsive */
+        /* Responsive enhancements */
         @media (max-width: 768px) {
             body {
                 padding: 30px 16px;
             }
             .container {
                 padding: 40px 28px;
+                border-radius: var(--radius-lg);
             }
             h1 {
                 font-size: 2.5rem;
@@ -264,6 +266,47 @@
             }
             .card {
                 padding: 28px 24px;
+            }
+            .badge {
+                padding: 10px 20px;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 20px 10px;
+            }
+            .container {
+                padding: 35px 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            p {
+                font-size: 0.95rem;
+            }
+            li {
+                font-size: 0.95rem;
+                padding-left: 24px;
+            }
+            .badge {
+                padding: 8px 18px;
+                font-size: 14px;
+            }
+            .badge-icon {
+                width: 22px;
+                height: 22px;
+                font-size: 14px;
+            }
+            .card {
+                padding: 22px 18px;
             }
         }
     </style>
@@ -289,8 +332,8 @@
                 </p>
                 <p>Please include the following in your request:</p>
                 <ul>
-                    <li>The <strong>Google account email</strong> used to sign in to CodeBlink.</li>
-                    <li>A brief note stating that you want your account and all associated data permanently deleted.</li>
+                    <li>The <strong>email address</strong> you used to sign up for CodeBlink.</li>
+                    <li>A clear statement that you want your account and all linked data permanently deleted.</li>
                 </ul>
                 <div class="highlight-email">
                     <strong style="color: var(--primary);">📧 Email:</strong>
@@ -303,13 +346,14 @@
         <section>
             <h2>What Will Be Deleted</h2>
             <div class="card">
-                <p>Upon successful verification and processing of your request, the following data will be permanently deleted:</p>
+                <p>After verifying your request, we will permanently delete the following data tied to your account:</p>
                 <ul>
-                    <li>Firebase Authentication account credentials</li>
-                    <li>User profile information and preferences</li>
-                    <li>Stored application-related user data</li>
-                    <li>Real‑time collaboration data and room history associated with the account</li>
-                    <li>Session tokens and login records</li>
+                    <li><strong>Firebase Authentication</strong> account credentials.</li>
+                    <li><strong>Profile information</strong> – your email, display name, and user ID.</li>
+                    <li><strong>Room participation history</strong> – all records of rooms you created or joined.</li>
+                    <li><strong>Code & collaboration data</strong> – any code you wrote, chat messages you sent, and participant lists from your sessions.</li>
+                    <li><strong>Mail/invites</strong> – invitations you sent or received through the in‑app mail system.</li>
+                    <li><strong>Session tokens</strong> and login records.</li>
                 </ul>
             </div>
         </section>
@@ -319,15 +363,15 @@
             <h2>Data Retention Policy</h2>
             <div class="card">
                 <p>
-                    Some information may be retained temporarily for legitimate operational purposes, including:
+                    Some information may be retained temporarily for legitimate operational purposes, such as:
                 </p>
                 <ul>
-                    <li>Security audits and fraud prevention</li>
-                    <li>Legal compliance requirements</li>
-                    <li>Billing or dispute resolution (if applicable)</li>
+                    <li>Security audits and fraud prevention.</li>
+                    <li>Legal compliance requirements.</li>
+                    <li>Billing or dispute resolution (if applicable in future).</li>
                 </ul>
                 <p>
-                    In general, all eligible user data is <strong style="color: var(--text-primary);">permanently deleted within 30 days</strong> of receiving and verifying your deletion request. You will receive a confirmation once the process is complete.
+                    All eligible user data is <strong style="color: var(--text-primary);">permanently deleted within 30 days</strong> of receiving and verifying your deletion request. You will receive a confirmation email once the process is complete.
                 </p>
             </div>
         </section>
@@ -336,7 +380,7 @@
         <section>
             <h2>Need Help?</h2>
             <div class="card">
-                <p>If you have any questions regarding your privacy, account data, or the deletion process, feel free to contact us anytime.</p>
+                <p>If you have any questions about your privacy, account data, or the deletion process, feel free to reach out anytime.</p>
                 <div class="contact-info">
                     <div class="contact-item">
                         <span class="contact-icon">👤</span>
